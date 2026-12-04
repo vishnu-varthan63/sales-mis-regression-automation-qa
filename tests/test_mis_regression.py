@@ -5,7 +5,7 @@ import pandas as pd
 import pytest
 from src.mis_validator import classify_abc, validate_sales_frame
 
-DATA_DIR = Path(r"f:\resume\sales-mis-excel-python-automation\data")
+DATA_DIR = Path(r"f:\resume\BA\sales-mis-excel-python-automation\data")
 
 
 @pytest.fixture(scope="module")
